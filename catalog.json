@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "3290d5fad6f595056de253e4804a0839b794ba3a",
+  "revision": "9126131205fa29fb9692cc15987e525b99ee4dd4",
   "sets": [
     {
       "id": "chrome",
@@ -954,41 +954,6 @@
           "title": "書式なしで貼り付け",
           "keys": "Ctrl+Shift+V",
           "category": "テキスト編集"
-        }
-      ]
-    },
-    {
-      "id": "editing",
-      "title": "テキスト編集",
-      "description": "一般的な編集キーのサンプルです。対象アプリに合わせて変更できます。",
-      "path": "sets/editing.json",
-      "updatedAt": "2026-11-23T00:47:32+09:00",
-      "sha256": "0d19560000dcaa33e5173438c67b6e74e13cb5e2033e4e3b53287a107a3255de",
-      "commands": [
-        {
-          "title": "コピー",
-          "keys": "Ctrl+C",
-          "category": "クリップボード"
-        },
-        {
-          "title": "切り取り",
-          "keys": "Ctrl+X",
-          "category": "クリップボード"
-        },
-        {
-          "title": "貼り付け",
-          "keys": "Ctrl+V",
-          "category": "クリップボード"
-        },
-        {
-          "title": "すべて選択",
-          "keys": "Ctrl+A",
-          "category": "編集"
-        },
-        {
-          "title": "元に戻す",
-          "keys": "Ctrl+Z",
-          "category": "編集"
         }
       ]
     },
